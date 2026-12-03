@@ -45,7 +45,7 @@ export default function Footer() {
                             </div>
                             <div className="flex flex-col">
                                 <span className="text-2xl font-serif text-white tracking-[0.2em] uppercase block">
-                                    German 
+                                    Royal Marble
                                 </span>
                                 <span className="text-[9px] tracking-[0.4em] uppercase text-accent font-semibold">
                                     Hotel &amp; Suites
@@ -151,7 +151,7 @@ export default function Footer() {
 
                 {/* Bottom Copyright & Social */}
                 <div className="mt-10 flex flex-col md:flex-row items-center justify-between text-gray-500 text-xs font-light gap-4">
-                    <p>&copy; {new Date().getFullYear()} Vandin Royal Hotel &amp; Suites. All rights reserved. Designed for Extraordinary Living.</p>
+                    <p>&copy; {new Date().getFullYear()} Royal Marble Hotel &amp; Suites. All rights reserved. Designed for Extraordinary Living.</p>
                     
                     <div className="flex space-x-6 items-center">
                         <Link href="/privacy" className="hover:text-accent transition-colors">Privacy Policy</Link>

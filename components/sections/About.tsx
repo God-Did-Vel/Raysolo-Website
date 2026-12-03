@@ -31,7 +31,7 @@ export default function About() {
                             transition={{ duration: 0.8 }}
                         >
                             <span className="text-accent uppercase tracking-[0.35em] text-xs mb-4 block font-semibold">
-                                The German Heritage
+                                The Royal Heritage
                             </span>
                             <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif text-white mb-6 leading-tight">
                                 A Sanctuary of <br />
@@ -40,7 +40,7 @@ export default function About() {
 
                             <div className="space-y-5 text-gray-300 font-light leading-relaxed mb-8 text-base">
                                 <p>
-                                    Since its inception, <strong className="text-white font-medium">GermanHotel &amp; Suites</strong> has redefined the art of bespoke hospitality. Nestled in a prestigious metropolitan sanctuary, our establishment harmoniously combines neoclassical architecture with state-of-the-art modern comforts.
+                                    Since its inception, <strong className="text-white font-medium">Royal Marble Hotel &amp; Suites</strong> has redefined the art of bespoke hospitality. Nestled in a prestigious metropolitan sanctuary, our establishment harmoniously combines neoclassical architecture with state-of-the-art modern comforts.
                                 </p>
                                 <p>
                                     Every detail—from curated museum-grade artwork adorning marble corridors to private butler service attending to every whim—is meticulously tailored to ensure an unforgettable sojourn.

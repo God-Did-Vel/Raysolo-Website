@@ -8,17 +8,17 @@ import SplashScreen from "@/components/ui/SplashScreen";
 import ClientLayoutWrapper from "@/components/layout/ClientLayoutWrapper";
 
 export const metadata: Metadata = {
-  title: "German Hotel & Suites | Premium Luxury Hotel",
-  description: "Experience the ultimate luxury at Vandin Royal Hotel & Suites. Book bespoke suites, fine dining, and wellness retreats.",
-  keywords: "German Hotel & Suites & Suites, luxury hotel, 5-star suites, fine dining, luxury spa, boutique hotel",
+  title: "Royal Marble Hotel & Suites | Premium Luxury Hotel",
+  description: "Experience the ultimate luxury at Vandin Royal Marble Hotel & Suites. Book bespoke suites, fine dining, and wellness retreats.",
+  keywords: "Royal Marble Hotel & Suites, luxury hotel, 5-star suites, fine dining, luxury spa, boutique hotel",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "German Hotel & Suites & Suites | Premium Luxury Hotel",
-    description: "Experience the ultimate luxury at Vandin Royal Hotel & Suites.",
-    siteName: "German Hotel & Suites",
+    title: "Royal Marble Hotel & Suites | Premium Luxury Hotel",
+    description: "Experience the ultimate luxury at Vandin Royal Marble Hotel & Suites.",
+    siteName: "Royal Marble Hotel & Suites",
     type: "website",
   }
 };

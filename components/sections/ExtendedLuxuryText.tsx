@@ -7,7 +7,7 @@ export default function ExtendedLuxuryText() {
                 </h3>
                 <div className="max-w-4xl mx-auto space-y-6 text-gray-400 font-light text-base md:text-lg leading-relaxed">
                     <p>
-                        At German Hotel & Suites, luxury transcends the ordinary. From the moment you step into our meticulously
+                        At Royal Marble Hotel & Suites, luxury transcends the ordinary. From the moment you step into our meticulously
                         designed spaces, you are enveloped in an ambiance of refined sophistication and warm European hospitality.
                         Every architectural detail, piece of bespoke furniture, and carefully curated work of art has been thoughtfully
                         placed to inspire awe and provide an unparalleled sense of tranquility.

@@ -61,7 +61,7 @@ export default function SplashScreen({ children }: { children: React.ReactNode }
                             className="text-center px-4"
                         >
                             <h1 className="font-serif text-3xl md:text-5xl text-white tracking-[0.15em] uppercase font-light mb-2">
-                                German
+                                Royal Marble
                             </h1>
                             <p className="font-sans text-[11px] md:text-xs tracking-[0.4em] uppercase text-accent font-semibold">
                                 Hotel &amp; Suites

@@ -90,7 +90,7 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, delay: 0.7 }}
                 >
-                    German<br className="hidden sm:inline" />
+                    Royal Marble<br className="hidden sm:inline" />
                     <span className="italic font-normal text-white/95"> Hotel &amp; Suites</span>
                 </motion.h1>
 
